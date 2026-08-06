@@ -1,0 +1,7 @@
+{
+  "repository": "ylcr01/AI-SYSTEM2.0",
+  "baseImplementation": "ylcr01/AI-SYSTEM2.0.1@d263bdf2d082d8dd6b8f8f8437f93e5fc4d6afd8",
+  "behaviorSource": "ylcr01/AI-SYSTEM@713835d953fc3658505a4a8128a48017a1bb0a98",
+  "targetVersion": "2.1.0",
+  "note": "在 V2.0.1 可信门禁上迁移 V1.1 总预算、缓存、输入周期、重试与真实工程经验；独立 Agent 不设默认门禁。"
+}

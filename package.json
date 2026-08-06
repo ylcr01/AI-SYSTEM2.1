@@ -1,0 +1,23 @@
+{
+  "name": "personal-ai-system-v2",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "面向强模型、融合可信门禁与真实工程经验的个人 AI 软件生产系统",
+  "scripts": {
+    "check": "node ./40-脚本/check-system.mjs",
+    "test": "node --test ./60-测试/core/*.test.mjs ./60-测试/integration/*.test.mjs ./60-测试/scenarios/*.test.mjs",
+    "test:core": "node --test ./60-测试/core/*.test.mjs",
+    "test:integration": "node --test ./60-测试/integration/*.test.mjs",
+    "test:scenarios": "node --test ./60-测试/scenarios/*.test.mjs",
+    "test:baseline": "npm run check && npm test",
+    "context": "node ./40-脚本/build-context.mjs",
+    "task": "node ./40-脚本/task.mjs",
+    "checks": "node ./40-脚本/run-checks.mjs",
+    "registry": "node ./40-脚本/manage-registry.mjs",
+    "validate:evidence": "node ./40-脚本/validate-evidence.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

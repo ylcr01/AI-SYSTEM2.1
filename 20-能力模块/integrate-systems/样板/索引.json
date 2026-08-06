@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "integrate-systems-default",
+      "description": "integrate-systems 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "code"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "systems"
+      ],
+      "contract": {
+        "id": "integrate-systems",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}

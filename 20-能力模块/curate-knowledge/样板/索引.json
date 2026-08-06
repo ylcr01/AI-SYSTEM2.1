@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "curate-knowledge-default",
+      "description": "curate-knowledge 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "code"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "knowledge"
+      ],
+      "contract": {
+        "id": "curate-knowledge",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}

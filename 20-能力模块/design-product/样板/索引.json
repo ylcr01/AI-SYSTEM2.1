@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "design-product-default",
+      "description": "design-product 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "code"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "product"
+      ],
+      "contract": {
+        "id": "design-product",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}

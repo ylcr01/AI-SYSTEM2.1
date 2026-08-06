@@ -1,0 +1,205 @@
+
+> personal-ai-system-v2@2.1.0 test:baseline
+> npm run check && npm test
+
+
+> personal-ai-system-v2@2.1.0 check
+> node ./40-脚本/check-system.mjs
+
+{
+  "ok": true,
+  "version": "2.1.0",
+  "filesChecked": 18,
+  "skills": 10,
+  "knowledgeRoutes": 5,
+  "registryWarnings": [],
+  "errors": []
+}
+
+> personal-ai-system-v2@2.1.0 test
+> node --test ./60-测试/core/*.test.mjs ./60-测试/integration/*.test.mjs ./60-测试/scenarios/*.test.mjs
+
+TAP version 13
+# Subtest: 预算针对整个验证周期累计
+ok 1 - 预算针对整个验证周期累计
+  ---
+  duration_ms: 0.657996
+  type: 'test'
+  ...
+# Subtest: 只有无副作用检查可缓存
+ok 2 - 只有无副作用检查可缓存
+  ---
+  duration_ms: 0.129132
+  type: 'test'
+  ...
+# Subtest: 缓存绑定 ChangeSet、周期、命令和环境
+ok 3 - 缓存绑定 ChangeSet、周期、命令和环境
+  ---
+  duration_ms: 4.222132
+  type: 'test'
+  ...
+# Subtest: Evidence 绑定 Task、ChangeSet、周期和 Payload Hash
+ok 4 - Evidence 绑定 Task、ChangeSet、周期和 Payload Hash
+  ---
+  duration_ms: 1.547195
+  type: 'test'
+  ...
+# Subtest: 人工 Evidence 不能冒充技术检查
+ok 5 - 人工 Evidence 不能冒充技术检查
+  ---
+  duration_ms: 0.361016
+  type: 'test'
+  ...
+# Subtest: Evidence Summary 找出缺失 Acceptance 和 Covers
+ok 6 - Evidence Summary 找出缺失 Acceptance 和 Covers
+  ---
+  duration_ms: 0.736753
+  type: 'test'
+  ...
+# Subtest: 自检允许存在但不能伪装独立
+ok 7 - 自检允许存在但不能伪装独立
+  ---
+  duration_ms: 1.788222
+  type: 'test'
+  ...
+# Subtest: 不同 Actor、Session 且有 Provenance 可声明 Independent
+ok 8 - 不同 Actor、Session 且有 Provenance 可声明 Independent
+  ---
+  duration_ms: 0.309409
+  type: 'test'
+  ...
+# Subtest: State Manager 是唯一写入者并使用 Revision
+ok 9 - State Manager 是唯一写入者并使用 Revision
+  ---
+  duration_ms: 3.295477
+  type: 'test'
+  ...
+# Subtest: Accepted 归档到历史并移出进行中
+ok 10 - Accepted 归档到历史并移出进行中
+  ---
+  duration_ms: 2.097822
+  type: 'test'
+  ...
+# Subtest: Intent 只做初步分类，真实 Auth ChangeSet 升级 Controlled
+ok 11 - Intent 只做初步分类，真实 Auth ChangeSet 升级 Controlled
+  ---
+  duration_ms: 2.699664
+  type: 'test'
+  ...
+# Subtest: UI 文件不自动要求 Browser
+ok 12 - UI 文件不自动要求 Browser
+  ---
+  duration_ms: 0.365311
+  type: 'test'
+  ...
+# Subtest: Review 只有显式要求时才是 Gate
+ok 13 - Review 只有显式要求时才是 Gate
+  ---
+  duration_ms: 0.158905
+  type: 'test'
+  ...
+# Subtest: 相同输入失败禁止机械重跑，诊断性重试最多一次
+ok 14 - 相同输入失败禁止机械重跑，诊断性重试最多一次
+  ---
+  duration_ms: 0.194568
+  type: 'test'
+  ...
+# Subtest: 计划选择最低成本且能补充 Covers 的检查
+ok 15 - 计划选择最低成本且能补充 Covers 的检查
+  ---
+  duration_ms: 1.327509
+  type: 'test'
+  ...
+# Subtest: 相同 ChangeSet 的无副作用检查复用缓存
+ok 16 - 相同 ChangeSet 的无副作用检查复用缓存
+  ---
+  duration_ms: 25.754637
+  type: 'test'
+  ...
+# Subtest: 自动计划禁止外部写入
+ok 17 - 自动计划禁止外部写入
+  ---
+  duration_ms: 0.453803
+  type: 'test'
+  ...
+# Subtest: 局部任务不加载 Canonical
+ok 18 - 局部任务不加载 Canonical
+  ---
+  duration_ms: 35.058597
+  type: 'test'
+  ...
+# Subtest: 结构性任务最多加载一个主要 Canonical
+ok 19 - 结构性任务最多加载一个主要 Canonical
+  ---
+  duration_ms: 30.140688
+  type: 'test'
+  ...
+# Subtest: 额外 Agent 不在上下文中被自动要求
+ok 20 - 额外 Agent 不在上下文中被自动要求
+  ---
+  duration_ms: 27.586045
+  type: 'test'
+  ...
+# Subtest: 只有用户明确要求时 Independent Review 才成为 Gate
+ok 21 - 只有用户明确要求时 Independent Review 才成为 Gate
+  ---
+  duration_ms: 84.124959
+  type: 'test'
+  ...
+# Subtest: Baseline 后只计算任务新增变化
+ok 22 - Baseline 后只计算任务新增变化
+  ---
+  duration_ms: 35.881888
+  type: 'test'
+  ...
+# Subtest: Scope 相对执行目标解析且越界被拒绝
+ok 23 - Scope 相对执行目标解析且越界被拒绝
+  ---
+  duration_ms: 25.840976
+  type: 'test'
+  ...
+# Subtest: Standard 任务完成准备、自动验证、交付和用户验收
+ok 24 - Standard 任务完成准备、自动验证、交付和用户验收
+  ---
+  duration_ms: 81.289969
+  type: 'test'
+  ...
+# Subtest: Controlled 不自动要求独立 Agent
+ok 25 - Controlled 不自动要求独立 Agent
+  ---
+  duration_ms: 65.226036
+  type: 'test'
+  ...
+# Subtest: 交付后文件变化使用户验收失败
+ok 26 - 交付后文件变化使用户验收失败
+  ---
+  duration_ms: 67.129904
+  type: 'test'
+  ...
+# Subtest: 相同输入失败禁止机械重跑，输入变化后可继续
+ok 27 - 相同输入失败禁止机械重跑，输入变化后可继续
+  ---
+  duration_ms: 87.036918
+  type: 'test'
+  ...
+# Subtest: CLI 完整闭环可运行
+ok 28 - CLI 完整闭环可运行
+  ---
+  duration_ms: 223.999744
+  type: 'test'
+  ...
+# Subtest: 系统自身完整检查通过
+ok 29 - 系统自身完整检查通过
+  ---
+  duration_ms: 28.528012
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 611.898238

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "clarify-requirements-default",
+      "description": "clarify-requirements 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "code"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "requirements"
+      ],
+      "contract": {
+        "id": "clarify-requirements",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}

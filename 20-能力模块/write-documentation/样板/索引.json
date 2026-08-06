@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "write-documentation-default",
+      "description": "write-documentation 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "documentation"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "documentation"
+      ],
+      "contract": {
+        "id": "write-documentation",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}

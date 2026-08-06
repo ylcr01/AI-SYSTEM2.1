@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-06T10:09:00+08:00",
+  "root": "AI-SYSTEM2.1",
+  "fileCount": 125,
+  "files": [
+    {
+      "path": ".ai/checks.json",
+      "bytes": 1354,
+      "sha256": "fd9148e037256a76ef8affd984b94c56f688c0e1b8b1f21c0cfdada2b630623a"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 208,
+      "sha256": "f4e1be0bb8f765dccb19d5de57bd254551c8dbaf604daf7f93c7478ff2f48401"
+    },
+    {
+      "path": "10-注册表/README.md",
+      "bytes": 256,
+      "sha256": "d038ac4998b9f0fb4840ed5839ec197f19f8a23c2531dcf874228f69554fdacf"
+    },
+    {
+      "path": "10-注册表/local.paths.example.json",
+      "bytes": 101,
+      "sha256": "33850af33b47a0f633882115572800c1c809102643162146882fefba6fd51d5b"
+    },
+    {
+      "path": "10-注册表/projects.json",
+      "bytes": 43,
+      "sha256": "211a77112c07ac15538b81d8de7148b52d12d9160aac0240334cdc1a00c4306f"
+    },
+    {
+      "path": "10-注册表/templates.json",
+      "bytes": 44,
+      "sha256": "01d41e6024c2e3cf2da7bb77912edf67741823fb91d6df7b5afd2b06ef5daf28"
+    },
+    {
+      "path": "20-能力模块/00-质量宪法.md",
+      "bytes": 470,
+      "sha256": "a0d5fa0b8e0440811f1e525e899d12d49cbc450bad98b3818dfdff255e383b73"
+    },
+    {
+      "path": "20-能力模块/10-通用工程契约.md",
+      "bytes": 754,
+      "sha256": "05ff2f749ef5cb2fb3e7b1aa4c514ddf45ea3de89f52fa26fc50bb1fbb276b4c"
+    },
+    {
+      "path": "20-能力模块/README.md",
+      "bytes": 329,
+      "sha256": "9be15103b68f67889b3d985c56b265452d4442ac38eda278e0b76be2eed147d9"
+    },
+    {
+      "path": "20-能力模块/clarify-requirements/CONTRACT.md",
+      "bytes": 128,
+      "sha256": "eb277324095f518199b594a305e15933152e1d4ae89aaf51e66ed81784e9fa7f"
+    },
+    {
+      "path": "20-能力模块/clarify-requirements/SKILL.md",
+      "bytes": 269,
+      "sha256": "a3538e4b41a266488bf74e6297270e677d0b5b06f8f3b1b88f2bebb14a20658a"
+    },
+    {
+      "path": "20-能力模块/clarify-requirements/VERIFICATION.md",
+      "bytes": 122,
+      "sha256": "0887ca4f77c7e960303ed838e443d49c806e08de6db4131cf2e8bd9379e2bdd2"
+    },
+    {
+      "path": "20-能力模块/clarify-requirements/样板/10-默认.md",
+      "bytes": 134,
+      "sha256": "81570dde244621e2f1488e7007494c36902ad363d03b0dbf62076d9e5432d3c9"
+    },
+    {
+      "path": "20-能力模块/clarify-requirements/样板/索引.json",
+      "bytes": 513,
+      "sha256": "b84a467ef14c758186281cc88df4af95b7016b62dffbd7ec90298f17ce04a56e"
+    },
+    {
+      "path": "20-能力模块/curate-knowledge/CONTRACT.md",
+      "bytes": 122,
+      "sha256": "38ad4b32156cbc25eb60105adba1815905fd01a768e27bb0824f6acba59c033c"
+    },
+    {
+      "path": "20-能力模块/curate-knowledge/SKILL.md",
+      "bytes": 252,
+      "sha256": "0888cb4a09d94f35693230346ed12cd54885ec4beb3e6d59f40db019b1454f0e"
+    },
+    {
+      "path": "20-能力模块/curate-knowledge/VERIFICATION.md",
+      "bytes": 127,
+      "sha256": "000a5b1c8621eb15beb60193ab0fa152ed6ca0157fe8878dc7260d8cd1da4c48"
+    },
+    {
+      "path": "20-能力模块/curate-knowledge/样板/10-默认.md",
+      "bytes": 98,
+      "sha256": "8586c2ac4517026b99895a5bc0c251f76a915cead687d0cccdf3a18efccdc86a"
+    },
+    {
+      "path": "20-能力模块/curate-knowledge/样板/索引.json",
+      "bytes": 498,
+      "sha256": "18c38bbb84aac3e6b6181e0c2c37e2ee5445c82be4a77f3d78566bb3a472feda"
+    },
+    {
+      "path": "20-能力模块/design-product/CONTRACT.md",
+      "bytes": 140,
+      "sha256": "5d85ebf717e6f409cb3b073d8c751c18df0106d86688e27a7afcfc0e87687a73"
+    },
+    {
+      "path": "20-能力模块/design-product/SKILL.md",
+      "bytes": 260,
+      "sha256": "9bcb93b34b9680d87979089c034d561a5de96ec76d1079cc63a9783c25372099"
+    },
+    {
+      "path": "20-能力模块/design-product/VERIFICATION.md",
+      "bytes": 96,
+      "sha256": "1076e4c020289397e4c8490cb80b6e38422429892da418c69c09b501c96d9ade"
+    },
+    {
+      "path": "20-能力模块/design-product/样板/10-默认.md",
+      "bytes": 128,
+      "sha256": "1cd8e30244c13af16251b082e950e54add0344dd93e2559fa02348ac36a4690a"
+    },
+    {
+      "path": "20-能力模块/design-product/样板/索引.json",
+      "bytes": 490,
+      "sha256": "6c1f32fa69ba60db7cc2bb59d38133184c81ca3e240d0df119b64304ffdc295c"
+    },
+    {
+      "path": "20-能力模块/design-ui/CONTRACT.md",
+      "bytes": 136,
+      "sha256": "81dc738a7912da46b0e3213ef790333181e210c4b8dc04d17249bca0bb863bc4"
+    },
+    {
+      "path": "20-能力模块/design-ui/SKILL.md",
+      "bytes": 247,
+      "sha256": "3f2c05f877f22b748ca1e4ed3c4a0db20b009570e2c8f17f4608e2fc3fc8b337"
+    },
+    {
+      "path": "20-能力模块/design-ui/VERIFICATION.md",
+      "bytes": 158,
+      "sha256": "8e3d22276b1c4a31f0c4b3b518e453f64525503c0006a21b0b9d98b5fa7a11ba"
+    },
+    {
+      "path": "20-能力模块/design-ui/样板/10-默认.md",
+      "bytes": 131,
+      "sha256": "decbfeb9b286bd4c53135fd19f40603f28a712e2991fe330db31f9304f027d41"
+    },
+    {
+      "path": "20-能力模块/design-ui/样板/索引.json",
+      "bytes": 470,
+      "sha256": "35620fa60eae697021d3f5dc877668709eab479482b110d337005ef6c1a94be2"
+    },
+    {
+      "path": "20-能力模块/develop-app/CONTRACT.md",
+      "bytes": 112,
+      "sha256": "8f43d632bbc184405cee2d78a0e8712ad7baaee68cb89f43ec69b3da4056d756"
+    },
+    {
+      "path": "20-能力模块/develop-app/SKILL.md",
+      "bytes": 236,
+      "sha256": "6aeac23e848c57986608a55fb72578f9afffea2321446729aaeec6c75dd2f84c"
+    },
+    {
+      "path": "20-能力模块/develop-app/VERIFICATION.md",
+      "bytes": 117,
+      "sha256": "30b9730e4ac540b7a9139908ead63be9e21b18974fbf746abb36eb7bcc7e1132"
+    },
+    {
+      "path": "20-能力模块/develop-app/样板/10-默认.md",
+      "bytes": 135,
+      "sha256": "db60bdcbb30830db94784f6916b42b9fac69c4dffb0d8cd0c570e9ca401758fe"
+    },
+    {
+      "path": "20-能力模块/develop-app/样板/索引.json",
+      "bytes": 477,
+      "sha256": "4ebb9ae41d6bed95eba6ddb01cea18d84643b0354c7df5f08c7723a2744655ab"
+    },
+    {
+      "path": "20-能力模块/develop-server/CONTRACT.md",
+      "bytes": 155,
+      "sha256": "a12dde29987fdaa403f02b9734cca2a2ec62002f8138bbfa04cd631461692cc2"
+    },
+    {
+      "path": "20-能力模块/develop-server/SKILL.md",
+      "bytes": 269,
+      "sha256": "0e8abd5a64fb4b65f7bc58138b3ba1b0ea4879fd6ecaa1333cc0803e5d2e7624"
+    },
+    {
+      "path": "20-能力模块/develop-server/VERIFICATION.md",
+      "bytes": 118,
+      "sha256": "a09fa659c8b91987db1a2397cd442320a40a3b8ea75746d8cb48f24bbdf76c37"
+    },
+    {
+      "path": "20-能力模块/develop-server/样板/10-默认.md",
+      "bytes": 115,
+      "sha256": "891ec5f7a1209774597e9e6c2fb14404d6c3bef8373b4e7a4a55915731e06455"
+    },
+    {
+      "path": "20-能力模块/develop-server/样板/索引.json",
+      "bytes": 489,
+      "sha256": "09259ccacc92b527522a62998c2781c9f2d523a7456703090322d08586559999"
+    },
+    {
+      "path": "20-能力模块/develop-web/CONTRACT.md",
+      "bytes": 174,
+      "sha256": "13cdd0530e108b9c93df9bac03920122777ba83aff859f051b667e907d974d1a"
+    },
+    {
+      "path": "20-能力模块/develop-web/SKILL.md",
+      "bytes": 261,
+      "sha256": "317e60ff4e7af816cc02d3fe5388e67a2c9b47c5bfaa7b01023ea254d45fa175"
+    },
+    {
+      "path": "20-能力模块/develop-web/VERIFICATION.md",
+      "bytes": 174,
+      "sha256": "7267491274c2460fb65901c8d8b3f67802894fde7d6feac4a7386c7decb71388"
+    },
+    {
+      "path": "20-能力模块/develop-web/样板/10-默认.md",
+      "bytes": 146,
+      "sha256": "0b28d8e13b7bfaaac15392a08a75b9e10175a48ee472392e99b61efc0b0a7718"
+    },
+    {
+      "path": "20-能力模块/develop-web/样板/索引.json",
+      "bytes": 477,
+      "sha256": "b2db321a2fb2878e91afe80a37333a6b0c9118d0f4b2d2aaf6297cc344e1af5d"
+    },
+    {
+      "path": "20-能力模块/integrate-systems/CONTRACT.md",
+      "bytes": 138,
+      "sha256": "447cec15d26e94bc6c186e47ba4e0f0d9e1c84f0fea7f5485e41ed2d2dc5b948"
+    },
+    {
+      "path": "20-能力模块/integrate-systems/SKILL.md",
+      "bytes": 251,
+      "sha256": "587e1f7d3cfaabd784d2568bd3a7399589723e62e66873c0eb6b64e0ae869298"
+    },
+    {
+      "path": "20-能力模块/integrate-systems/VERIFICATION.md",
+      "bytes": 128,
+      "sha256": "c352bb6e892b95b4031129686f68065728d8079da0c04969edf679613f5cb420"
+    },
+    {
+      "path": "20-能力模块/integrate-systems/样板/10-默认.md",
+      "bytes": 106,
+      "sha256": "c41dd5a634de27bcc0d4ed586f046f65fb54992e8f22b5bb1f624b5fa9cc0b7a"
+    },
+    {
+      "path": "20-能力模块/integrate-systems/样板/索引.json",
+      "bytes": 499,
+      "sha256": "c1490d785a8d074fb956756b3252d42edaabedc89e1948a93e28eb89b1f57a0a"
+    },
+    {
+      "path": "20-能力模块/operate-environments/CONTRACT.md",
+      "bytes": 138,
+      "sha256": "6ea252903246d0d5d228d7419be22156bcef748eaad8ebcc4c05601bc7b791f2"
+    },
+    {
+      "path": "20-能力模块/operate-environments/SKILL.md",
+      "bytes": 263,
+      "sha256": "c767b7422d0c4303d7708640b926e1192f2e236c0108763625718b5cfbc6d7b1"
+    },
+    {
+      "path": "20-能力模块/operate-environments/VERIFICATION.md",
+      "bytes": 109,
+      "sha256": "528d425f76a13beee16535f54cd0abc1cf61def501ff39081ffd76f86bf39730"
+    },
+    {
+      "path": "20-能力模块/operate-environments/样板/10-默认.md",
+      "bytes": 125,
+      "sha256": "d2fc84ee5df37f9540de2453c51fe6d1d1e7ed65a6f9cffdf7ddbd7e379600f5"
+    },
+    {
+      "path": "20-能力模块/operate-environments/样板/索引.json",
+      "bytes": 513,
+      "sha256": "b468aa4954b85001cf5a701ce8d179cf74cd927333f58b596a21c72e6aaa51d6"
+    },
+    {
+      "path": "20-能力模块/write-documentation/CONTRACT.md",
+      "bytes": 132,
+      "sha256": "adfb3dffef0d8625388671d3966822fe13520ba375ceca3867bc26ffaae748fd"
+    },
+    {
+      "path": "20-能力模块/write-documentation/SKILL.md",
+      "bytes": 267,
+      "sha256": "55012894994174c334a288e2f38752fde9807548aff98fcc400695c56d409ae8"
+    },
+    {
+      "path": "20-能力模块/write-documentation/VERIFICATION.md",
+      "bytes": 112,
+      "sha256": "060da64f08d774dfa7e3ef4e6a3bc9073dd75a658665e5718cc0a2a2ce1202bf"
+    },
+    {
+      "path": "20-能力模块/write-documentation/样板/10-默认.md",
+      "bytes": 113,
+      "sha256": "b2f01da282c70d14263952c25d69506d2f56bb557a725ddcabf3504dcee1ec35"
+    },
+    {
+      "path": "20-能力模块/write-documentation/样板/索引.json",
+      "bytes": 520,
+      "sha256": "95a33ecc053617a0349f4c9e8e4d8421116282eaec5aa68e15ae04b9bca8558e"
+    },
+    {
+      "path": "30-知识库/10-通用经验/10-任务理解与根因确认.md",
+      "bytes": 656,
+      "sha256": "cfdb7450634f0054b8d73eff79728a431eb2827fd302b69d8e39452fa21a0432"
+    },
+    {
+      "path": "30-知识库/10-通用经验/20-依赖精简与能力保护.md",
+      "bytes": 645,
+      "sha256": "42d48ed3ecf1d9b5d0d15fbab772f760462be045723ede3a57266e994ebf957b"
+    },
+    {
+      "path": "30-知识库/10-通用经验/30-临时后端与长期契约.md",
+      "bytes": 637,
+      "sha256": "26d7413cdf3482b9581969a6582d1243990c88b9e535077eb3a686faa004f8c5"
+    },
+    {
+      "path": "30-知识库/10-通用经验/40-新增文件职责归属.md",
+      "bytes": 619,
+      "sha256": "3618c62a6fdc9afa832db6e75b74466f4e5462eb965404e93af81c598dd54541"
+    },
+    {
+      "path": "30-知识库/10-通用经验/50-组合状态序列.md",
+      "bytes": 594,
+      "sha256": "c602e155123f7dc58d9aa9f8821f3bbc0039f5192fb11657f6c36c8d53715a20"
+    },
+    {
+      "path": "30-知识库/README.md",
+      "bytes": 223,
+      "sha256": "9be0aee00637e17708d06dad391a748b36a2b69724aed0dcc62486e0c6ed3418"
+    },
+    {
+      "path": "30-知识库/索引.json",
+      "bytes": 1093,
+      "sha256": "d66569b396a81a79900942cfc14ccb780005e0128be43e9ce3400b2fdf384615"
+    },
+    {
+      "path": "40-脚本/build-context.mjs",
+      "bytes": 560,
+      "sha256": "40c21b1fd15563ce59cd6354b1e6d5c7e2c8e9f17495c50d854509dd3d21b7e9"
+    },
+    {
+      "path": "40-脚本/check-system.mjs",
+      "bytes": 2627,
+      "sha256": "8055def206ac7c8a195d55f163cb0489145c4d95e9c26fd041cef092a339d793"
+    },
+    {
+      "path": "40-脚本/lib/args.mjs",
+      "bytes": 1299,
+      "sha256": "ddbd32a65d5069addce89bb8db3e1eb84fe732fcfbd4a2f55d8acd4352a63808"
+    },
+    {
+      "path": "40-脚本/lib/atomic-file.mjs",
+      "bytes": 1109,
+      "sha256": "bc5bbe8821aea64189b596a566f9617d1cb43bb89ad2150769ab8c26900f06bc"
+    },
+    {
+      "path": "40-脚本/lib/check-cache.mjs",
+      "bytes": 1807,
+      "sha256": "45295c997670ebff8bed768dc13cf8aa13c64e6fa2345759d7defc186499ad7a"
+    },
+    {
+      "path": "40-脚本/lib/check-planner.mjs",
+      "bytes": 6813,
+      "sha256": "0200d21756e877256aac0683a6d4e38fd1f7f7b71ad18e0f651333156a1b3d53"
+    },
+    {
+      "path": "40-脚本/lib/context-builder.mjs",
+      "bytes": 3122,
+      "sha256": "14fb82baa16cf62675b1c731f8bd7bd5ffd22772e14865897dbe3389217b9e4e"
+    },
+    {
+      "path": "40-脚本/lib/evidence.mjs",
+      "bytes": 4162,
+      "sha256": "860bcfca4b8e6d9d8438bbc429af309cbf0e9c5cb0bc8c986c5bde7a3c8eab34"
+    },
+    {
+      "path": "40-脚本/lib/git-state.mjs",
+      "bytes": 4751,
+      "sha256": "ac078c007926f101f1d12634e314fdbb5c8f37a40bd8b5080da118911751f89a"
+    },
+    {
+      "path": "40-脚本/lib/handoff.mjs",
+      "bytes": 1157,
+      "sha256": "173c72401460d16962188e2dfb41f04ed5a6902bd8e43190c6daf6345552a13e"
+    },
+    {
+      "path": "40-脚本/lib/quality-registry.mjs",
+      "bytes": 3759,
+      "sha256": "94077426974b6c5f480cf9d10bfbc4b30a8119d951a8f58852545632013fd919"
+    },
+    {
+      "path": "40-脚本/lib/registry.mjs",
+      "bytes": 11637,
+      "sha256": "d07e692ded8ef22aba44a6608ee47159c1ce6c952134c092deeffd9b9024d5ca"
+    },
+    {
+      "path": "40-脚本/lib/review.mjs",
+      "bytes": 2902,
+      "sha256": "5aefad2c9db9c68b672dc04e428509ece6b6501af304349815508ed9ab7a723c"
+    },
+    {
+      "path": "40-脚本/lib/state-manager.mjs",
+      "bytes": 4500,
+      "sha256": "4e4d54ff8cbe2464771403093b105dd134a4d63ef4507f0adacd7e21217f04d4"
+    },
+    {
+      "path": "40-脚本/lib/task-policy.mjs",
+      "bytes": 5904,
+      "sha256": "5c23f389a4e31c40785890cef2044c869689d4888ee7253b1a28d747e5f48bfd"
+    },
+    {
+      "path": "40-脚本/lib/task-runner.mjs",
+      "bytes": 14559,
+      "sha256": "b98238f8d4bdea681e8a9e00970347de7293ee85d58c8d6a1bd2858956cb25d3"
+    },
+    {
+      "path": "40-脚本/lib/verification-budget.mjs",
+      "bytes": 1172,
+      "sha256": "a109fdf718d7541ef302c0a9e64408c0e24521c48695e1f32886d18227200a49"
+    },
+    {
+      "path": "40-脚本/maintenance/rename-directory.mjs",
+      "bytes": 917,
+      "sha256": "a745cd6c3c9e3ad533c1a20a3e57f5b98ea44a43ed38cf55f9b0eacceaf6963e"
+    },
+    {
+      "path": "40-脚本/manage-registry.mjs",
+      "bytes": 4264,
+      "sha256": "0f4c28dbdb27e86fad3b1cd081164c1efa71262a2792f038df94bc819508e68b"
+    },
+    {
+      "path": "40-脚本/run-checks.mjs",
+      "bytes": 1482,
+      "sha256": "38753d7e089a21172a239b4ca387e9981e42154ec6a39457e7570c89c40afb9a"
+    },
+    {
+      "path": "40-脚本/task.mjs",
+      "bytes": 3333,
+      "sha256": "ba671eea75e25d553c418d945a617de7d4014069d8446df2129095ed3b974d23"
+    },
+    {
+      "path": "40-脚本/validate-evidence.mjs",
+      "bytes": 918,
+      "sha256": "670d600639894974f30f4d1a01465a56fe060fe6e1fcfdd0fa22236e8e48ab14"
+    },
+    {
+      "path": "50-检查规则/10-通用检查.md",
+      "bytes": 324,
+      "sha256": "ef86338e0f9e29c3e26303aaffdb215186a9daf1bbe451b447751a3a49145490"
+    },
+    {
+      "path": "50-检查规则/20-高风险检查.md",
+      "bytes": 356,
+      "sha256": "f5079ba7a80f09b40ed758f1089a9c5a7d58d32fc9cb9d927ab2347dd87f480a"
+    },
+    {
+      "path": "60-测试/core/budget-cache.test.mjs",
+      "bytes": 1553,
+      "sha256": "5b6796126089afe66dd705f80c5239c1fe9ac192016282d84d9f08241cb3546d"
+    },
+    {
+      "path": "60-测试/core/evidence.test.mjs",
+      "bytes": 1872,
+      "sha256": "e383e3ec92ada6537a28d50ce3b358e289b4f2ff041c01d5fde2545c1da352da"
+    },
+    {
+      "path": "60-测试/core/review.test.mjs",
+      "bytes": 1659,
+      "sha256": "4a4aa3cb72712e8fe5ef35385b3de815e7065c16a15f309d13863734c0fdc841"
+    },
+    {
+      "path": "60-测试/core/state-manager.test.mjs",
+      "bytes": 1873,
+      "sha256": "fa60b303c4d85e878129341223e3467643a747b2fb80d5f6b434962399192d22"
+    },
+    {
+      "path": "60-测试/core/task-policy.test.mjs",
+      "bytes": 1962,
+      "sha256": "eaeef480172216b9a9e47590ccee1fee02dff5981c37c304e81195bc19057651"
+    },
+    {
+      "path": "60-测试/helpers.mjs",
+      "bytes": 1668,
+      "sha256": "f786be42d0c2f6ec29a41237c68139f17492ca557276dda48a78c6d482d8d8b6"
+    },
+    {
+      "path": "60-测试/integration/check-planner.test.mjs",
+      "bytes": 2398,
+      "sha256": "a26a85c8ad84146d29566d77dc08b3045e4c2e0313bc16602e5d6f47b768e7f4"
+    },
+    {
+      "path": "60-测试/integration/context.test.mjs",
+      "bytes": 1235,
+      "sha256": "f475059e11827f5a9d6863b5267dc7c262ad1cfeeb3814c38f0f21f721cdae58"
+    },
+    {
+      "path": "60-测试/integration/explicit-review.test.mjs",
+      "bytes": 1764,
+      "sha256": "d475d3dc261a16bd3fbfd6ac06349ed13d5ccc8dd85a085fe23bc7a085ec0bc5"
+    },
+    {
+      "path": "60-测试/integration/git-state.test.mjs",
+      "bytes": 1197,
+      "sha256": "35dd9ec433f6aa5c875fadd1f82f66eba2f67eccbf232baca522b786faa5a915"
+    },
+    {
+      "path": "60-测试/integration/task-runner.test.mjs",
+      "bytes": 3894,
+      "sha256": "d30d9a3dcb43beb2fb566d6522e0b5a1be4245a8bc973e1618c2121f6021ccfb"
+    },
+    {
+      "path": "60-测试/scenarios/cli.test.mjs",
+      "bytes": 1658,
+      "sha256": "20a4123525c33def81decca71e48c2e315351034c526b3588670912bf8aa1720"
+    },
+    {
+      "path": "70-文档/10-最终决策摘要.md",
+      "bytes": 3330,
+      "sha256": "8078aa6f7ab9772b313a52de43708a93fe19ad21093d53ff728379e424558af4"
+    },
+    {
+      "path": "70-文档/100-实施路线与发布门槛.md",
+      "bytes": 3262,
+      "sha256": "c362b025d385fce4640f4454ba2e89cdc09588d34f62d027872162b58a97b21e"
+    },
+    {
+      "path": "70-文档/110-完整验收场景.md",
+      "bytes": 3963,
+      "sha256": "7b71d755fc874a0d454b0c03cab11a3c10c9daea30ac1af9585343b86544bc79"
+    },
+    {
+      "path": "70-文档/120-目录模块与接口契约.md",
+      "bytes": 3413,
+      "sha256": "b39ed47c68db0f9e937fd52832cc6616b67dbee8c6e85a71b6bdecd4d6140a47"
+    },
+    {
+      "path": "70-文档/130-代码包说明.md",
+      "bytes": 1110,
+      "sha256": "38b2c73d3c92ca07ac401f677f9d82643b47943dfa04f0357bc88d12565f64c1"
+    },
+    {
+      "path": "70-文档/140-完整验证记录.txt",
+      "bytes": 5321,
+      "sha256": "920830cec81488e427103d1f61343ad8b481cb81a050d44e05e0a77c54c93c32"
+    },
+    {
+      "path": "70-文档/20-产品定义与核心原则.md",
+      "bytes": 3610,
+      "sha256": "96d493023d2f11d4dd09bc1d68e228f7d17a5e70e84d1189bb2059883052c70f"
+    },
+    {
+      "path": "70-文档/30-总体架构.md",
+      "bytes": 2599,
+      "sha256": "bdc4c35fef21fe5f9eafdb2f864ca0cf8ddf47843cd314c8a6fc0ec930867ac6"
+    },
+    {
+      "path": "70-文档/40-任务模型与状态机.md",
+      "bytes": 3161,
+      "sha256": "e14a0cd100fcebe52a103a145664f341dcb65bd2c47120f8fd31e2bb7b348e1d"
+    },
+    {
+      "path": "70-文档/50-上下文与工程先验.md",
+      "bytes": 2713,
+      "sha256": "02ab7eda9a9869260fcbbc9f260936ae5e471c8cb72b5e5ba109127865dd3fcf"
+    },
+    {
+      "path": "70-文档/60-验证证据与测试策略.md",
+      "bytes": 3804,
+      "sha256": "c71c66f2a4e81e3dcce69c30001d8d1c457e8a93e3d5d89545f094e2e6abf967"
+    },
+    {
+      "path": "70-文档/70-Agent自主决策与审查真实性.md",
+      "bytes": 3109,
+      "sha256": "cbf511cf65276ed95e8d4fc0e9a54cea80563ad5a9b0f50016d345c049922ce8"
+    },
+    {
+      "path": "70-文档/80-规则生命周期与持续减重.md",
+      "bytes": 2698,
+      "sha256": "ff8cfb2fc0a659565210b28b750b695d5b17d0d2ae18db00b59d90492816d2f1"
+    },
+    {
+      "path": "70-文档/90-版本融合与迁移矩阵.md",
+      "bytes": 3145,
+      "sha256": "2257ff0581a1759bf7691566053837aec15cf6ed38e457f0afe01ff1cddc25db"
+    },
+    {
+      "path": "70-文档/README.md",
+      "bytes": 267,
+      "sha256": "96284733ca2c123ddb2279516920af77b9fbef248c0ae13b15b16c858c1edc00"
+    },
+    {
+      "path": "80-运行记录/README.md",
+      "bytes": 252,
+      "sha256": "e35b5864b345e8bf01446faf5f6f02539708be6619d95b41c2770ce1388f386b"
+    },
+    {
+      "path": "80-运行记录/进行中/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1017,
+      "sha256": "49aba58572ccdf6dc0193616f7fbd866b764e82ea3e0225488a22c814dc59750"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 609,
+      "sha256": "ec136eb073778d952999cfb4439b98832724dc7d7db85a88702e0f876625fd4d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1557,
+      "sha256": "1f24ad539631e698696598a06ecd9b3a0234ad6bb28ffe6986327a77ee91d548"
+    },
+    {
+      "path": "package.json",
+      "bytes": 959,
+      "sha256": "37b72d89b9c933bc932392acc3362157a9f478fc9da8dec8cf3fa9e46bba885c"
+    },
+    {
+      "path": "release-manifest.json",
+      "bytes": 1651,
+      "sha256": "621f14d87046ce84476c0b4748654c522986029161d8cc0f87d30cfb67749b9c"
+    },
+    {
+      "path": "source-baseline.json",
+      "bytes": 393,
+      "sha256": "e6fc0767d161b08f6c881e769f5bdfe7994a56bcd92ed8b18101f11f3ea34c9f"
+    }
+  ]
+}

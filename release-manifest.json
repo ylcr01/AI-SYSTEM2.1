@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "name": "AI-SYSTEM",
+  "version": "2.1.0",
+  "packageType": "complete-source-code",
+  "entrypoints": {
+    "task": "40-脚本/task.mjs",
+    "context": "40-脚本/build-context.mjs",
+    "checks": "40-脚本/run-checks.mjs",
+    "systemCheck": "40-脚本/check-system.mjs"
+  },
+  "requirements": {
+    "node": ">=20",
+    "externalDependencies": []
+  },
+  "sourceBaseline": {
+    "architecture": "AI-SYSTEM2.0",
+    "trustedGateImplementation": "AI-SYSTEM2.0.1@d263bdf2d082d8dd6b8f8f8437f93e5fc4d6afd8",
+    "behaviorAssets": "AI-SYSTEM V1.1@713835d953fc3658505a4a8128a48017a1bb0a98"
+  },
+  "implemented": [
+    "V5 single state manager with revision",
+    "registry and git identity",
+    "scope baseline changeset",
+    "structured evidence and payload hash",
+    "total verification budget",
+    "safe successful check cache",
+    "verification input cycles",
+    "same-input failure retry protection",
+    "single diagnostic retry",
+    "pre/post-check changeset freshness",
+    "actual changeset risk reclassification",
+    "browser is not automatically required by UI files",
+    "extra agents are model-decided unless explicitly required or prohibited",
+    "independent review provenance validation",
+    "prepare deliver accept CLI",
+    "contract canonical and experience routing"
+  ],
+  "verification": {
+    "command": "npm run test:baseline",
+    "systemCheck": "passed",
+    "tests": 29,
+    "passed": 29,
+    "failed": 0,
+    "syntaxCheck": "passed"
+  },
+  "status": "runnable-baseline",
+  "stabilityNote": "代码包可运行且自身测试通过；长期 stable 仍应以真实项目任务数据验证。"
+}

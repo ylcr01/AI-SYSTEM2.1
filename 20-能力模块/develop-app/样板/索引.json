@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 3,
+  "exemplars": [
+    {
+      "id": "develop-app-default",
+      "description": "develop-app 默认 Canonical",
+      "status": "active",
+      "artifactKinds": [
+        "code"
+      ],
+      "structureImpacts": [
+        "structural"
+      ],
+      "keywords": [
+        "app"
+      ],
+      "contract": {
+        "id": "develop-app",
+        "version": 1
+      },
+      "read": [
+        "10-默认.md"
+      ],
+      "supersededBy": null
+    }
+  ]
+}
